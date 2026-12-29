@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>init, Pfisterer und Medistim</title>
+<meta name="description" content="Aktien-Check zu init, Pfisterer und Medistim mit Szenarien bis Ende 2027. Stand 29. Dezember 2026.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#111,#f1f1ef);--mut:light-dark(#55585e,#a9adb4);--line:light-dark(#d5d7db,#383b41);--sf:light-dark(#c2410c,#8f2f08);--if:light-dark(#1d4ed8,#17389a);--sb:light-dark(#c2410c,#f0743a);--ib:light-dark(#1d4ed8,#7199ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-weight:800;font-stretch:112%;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);max-width:22ch}
+h2{font-size:clamp(25px,3vw,34px);margin-bottom:8px}
+h3{font-size:20px}
+p{margin:0;max-width:68ch}
+header.w{padding-top:28px;padding-bottom:24px}header p{margin-top:12px;color:var(--mut)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.f{color:#fff;padding:24px max(4vw,16px) 20px}
+.f.s{background:var(--sf)}.f.i{background:var(--if)}
+@media(min-width:1240px){.f.s{padding-left:max(4vw,calc(50vw - 604px))}.f.i{padding-right:max(4vw,calc(50vw - 604px))}}
+.f .px{font-size:clamp(44px,7vw,84px);font-weight:800;font-stretch:112%;line-height:1;margin:10px 0 4px;font-variant-numeric:tabular-nums}
+.f svg{display:block;width:100%;height:220px;margin:14px 0 10px;touch-action:pan-y}
+.f .v{font-size:19px;line-height:1.35;font-weight:600}
+section{padding-block:clamp(36px,5vw,60px)}
+section+section{border-top:3px solid var(--ink)}
+.sub{color:var(--mut);margin-bottom:26px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+.sc{position:relative;margin-top:18px}
+.r{margin-bottom:18px}.r .t{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.r b{font-weight:700}.r small,.n{font-size:14px;color:var(--mut)}
+.tr{position:relative;height:26px;margin:4px 0}
+.tr i{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0}
+.tr u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+.st{display:flex;gap:2px;height:56px;margin:12px 0 8px}
+.st div{display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff}
+.st div:first-child{border-radius:4px 0 0 4px}.st div:last-child{border-radius:0 4px 4px 0}
+.k0{background:#3a3d44}.k1{background:#6a6e77}.k2{background:#2f7d5b}.k3{background:#14553a}
+.lg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin-top:22px}.lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px;background:var(--c)}
+.big{font-size:clamp(34px,5vw,58px);font-weight:800;font-stretch:112%;line-height:1.05;margin:10px 0 8px}
+.s .big,h3.s{color:var(--sb)}.i .big,h3.i{color:var(--ib)}
+ul{list-style:none;margin:10px 0 0;padding:0}li{padding:10px 0;border-top:1px solid var(--line)}
+.g{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px}.g a{font-size:14px;color:var(--mut)}.g .w{padding:7px 0 0;margin:0;display:flex;gap:4px;max-width:none}.g i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--mut)}.s .g .on{background:var(--sb);border-color:var(--sb)}.i .g .on{background:var(--ib);border-color:var(--ib)}
+h4{font-size:16px;margin:22px 0 0}
+.d{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:12px 0;border-top:1px solid var(--line)}.d b{font-weight:800}
+.d em{font-style:normal;font-weight:700}
+details{border-top:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}summary:focus-visible,a:focus-visible{outline:3px solid var(--ib)}
+details p,details li{font-size:15px;max-width:80ch}details p{margin-bottom:12px}
+a{color:inherit;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;width:100%;margin-bottom:14px}th,td{text-align:left;padding:7px 12px 7px 0;border-top:1px solid var(--line);white-space:nowrap}
+@media(max-width:600px){.duo,.two{grid-template-columns:minmax(0,1fr)}.f svg{height:170px}.d{grid-template-columns:minmax(0,1fr)}}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:22px}nav>*{min-height:44px;display:inline-flex;align-items:center}nav b{border-bottom:3px solid var(--ink)}
+.a{--co:light-dark(#00806a,#1fa394);--fi:light-dark(#00705d,#0b5447)}.b{--co:light-dark(#6d28d9,#9b7bea);--fi:light-dark(#6d28d9,#48208f)}.c{--co:light-dark(#b4235a,#e0558a);--fi:light-dark(#b4235a,#7c1a40)}
+.tri,.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.three{gap:36px 44px;margin-top:22px}
+.tri .f{background:var(--fi);padding:24px max(2.4vw,16px)}.tri .px{font-size:clamp(38px,4.6vw,60px);margin:14px 0}
+.three h3{color:var(--co)}.three .tr i,.three .g .on{background:var(--co)}.three .g .on{border-color:var(--co)}
+.tri .f.a{padding-left:max(4vw,16px)}
+@media(min-width:1240px){.tri .f.a{padding-left:max(4vw,calc(50vw - 604px))}.tri .f.c{padding-right:max(4vw,calc(50vw - 604px))}}
+@media(max-width:860px){.tri,.three{grid-template-columns:minmax(0,1fr)}.tri .f{padding:24px max(4vw,16px)}}
+</style></head><body>
+<header class="w"><nav><a href="./">Singulus und IREN</a><b aria-current="page">Drei Nischenfirmen</b></nav>
+<h1>Drei starke Nischenfirmen, aber keine ist gerade ein Schnäppchen</h1>
+<p>Einschätzung von Claude (KI) bis Ende 2027. Stand der Kurse: 29. Dezember 2026.</p></header>
+
+<div class="tri">
+<div class="f a"><h3>init</h3>Technik für Bus und Bahn, Karlsruhe
+<div class="px">31,90 €</div>
+<p class="v">Rechnerisch die beste Chance. Alles hängt aber am vierten Quartal.</p></div>
+<div class="f b"><h3>Pfisterer</h3>Verbindungen für Stromnetze, Winterbach
+<div class="px">65,60 €</div>
+<p class="v">Die solideste der drei, der Preis ist fair. Nach einem Rückgang interessanter.</p></div>
+<div class="f c"><h3>Medistim</h3>Messgeräte für Herz-OPs, Oslo
+<div class="px">352 NOK</div>
+<p class="v">Die beste Firma, aber auch die teuerste. Zum Beobachten.</p></div>
+</div>
+
+<main class="w">
+<section><h2>Wohin die Kurse bis Ende 2027 laufen können</h2>
+<p class="sub">Drei Szenarien, von mir gerechnet, ohne Dividenden. Der senkrechte Strich ist der heutige Kurs.</p>
+<div class="three" id="sz"></div></section>
+
+<section><h2>Wie die Chancen stehen</h2>
+<p class="sub">Geschätzte Wahrscheinlichkeit für den Kurs Ende 2027, verglichen mit heute.</p>
+<div class="three" id="ch"></div>
+<div class="lg"><span style="--c:#3a3d44">mehr als 30 % tiefer</span><span style="--c:#6a6e77">bis 30 % tiefer</span><span style="--c:#2f7d5b">bis 30 % höher</span><span style="--c:#14553a">mehr als 30 % höher</span></div>
+<p style="margin-top:26px"><b>Und die nächsten drei Monate?</b> Allein aus den üblichen Schwankungen liegt init in zwei von drei Fällen zwischen etwa 24 und 43 €, Pfisterer zwischen 52 und 84 € und Medistim zwischen 306 und 405 NOK.</p></section>
+
+<section><h2>Was dafür und was dagegen spricht</h2>
+<p class="sub">Drei Punkte heißt: bewegt den Kurs stark.</p>
+<div class="three" id="gr"></div></section>
+
+<section><h2>Darauf kommt es als Nächstes an</h2><div id="dt" style="margin-top:20px"></div></section>
+
+<section><h2>So sicher ist das</h2>
+<p>Die Zahlen aus den Berichten sind belegt. Die Szenarien und Prozente sind mein Urteil, keine Messung, und können deutlich danebenliegen. Ich bin kein zugelassener Anlageberater und kenne deine Finanzen nicht. Das hier ist eine allgemeine Analyse und keine Empfehlung zum Kauf oder Verkauf.</p>
+<div style="margin-top:24px">
+<details><summary>So habe ich gerechnet</summary>
+<p>Umsatz 2027 mal operative Marge (EBIT), minus Zinsen und Steuern, geteilt durch die Aktienzahl. Das ergibt den Gewinn je Aktie. Mal dem KGV, also wie oft die Börse diesen Gewinn bezahlt, kommt der Kurs heraus. Alle Werte sind meine Annahmen.</p>
+<div class="scroll"><table><tr><th>Szenario</th><th>Umsatz 2027</th><th>Marge</th><th>Gewinn je Aktie</th><th>KGV</th><th>Kurs</th></tr>
+<tr><td>init schlecht</td><td>420 Mio. €</td><td>6,7 %</td><td>1,56 €</td><td>12</td><td>19 €</td></tr>
+<tr><td>init mittel</td><td>445 Mio. €</td><td>9,7 %</td><td>2,51 €</td><td>15</td><td>38 €</td></tr>
+<tr><td>init gut</td><td>470 Mio. €</td><td>11,5 %</td><td>3,19 €</td><td>19</td><td>60 €</td></tr>
+<tr><td>Pfisterer schlecht</td><td>530 Mio. €</td><td>11,5 %</td><td>2,36 €</td><td>15</td><td>35 €</td></tr>
+<tr><td>Pfisterer mittel</td><td>590 Mio. €</td><td>14,5 %</td><td>3,36 €</td><td>20</td><td>67 €</td></tr>
+<tr><td>Pfisterer gut</td><td>635 Mio. €</td><td>16,5 %</td><td>4,14 €</td><td>25</td><td>103 €</td></tr>
+<tr><td>Medistim schlecht</td><td>850 Mio. NOK</td><td>26 %</td><td>9,36 NOK</td><td>21</td><td>197 NOK</td></tr>
+<tr><td>Medistim mittel</td><td>930 Mio. NOK</td><td>30,5 %</td><td>12,02 NOK</td><td>29</td><td>349 NOK</td></tr>
+<tr><td>Medistim gut</td><td>1.010 Mio. NOK</td><td>33 %</td><td>14,12 NOK</td><td>34</td><td>480 NOK</td></tr></table></div>
+<p>Mit den Chancen gewichtet ergibt das rund 37 € für init (+15 %), 67 € für Pfisterer (+2 %) und 336 NOK für Medistim (−5 %). Für den Chancen-Balken habe ich um jedes Szenario zufällige Schwankungen simuliert und auf 5 % gerundet.</p>
+<p>Wie empfindlich das ist: Mit einem KGV, das vier Punkte tiefer oder höher liegt, verschiebt sich das mittlere Szenario bei init auf 28 oder 48 €, bei Pfisterer auf 54 oder 81 € und bei Medistim auf 300 oder 397 NOK.</p>
+<p>Pfisterers Gewinn 2026 ist durch eine ungewöhnlich niedrige Steuer (11 %) und eine Versicherungszahlung geschönt. Bereinigt komme ich auf ein KGV von etwa 22. Bei Medistim kommt für Anleger im Euroraum das Auf und Ab der norwegischen Krone dazu, das ist hier nicht eingerechnet.</p></details>
+<details><summary>Quellen und offene Punkte</summary><ul id="q"></ul>
+<p style="margin-top:12px">Offen: Dass Pfisterer und init in ihrer Nische weltweit vorne liegen, stützt sich vor allem auf Angaben der Firmen. Bei Medistim nannte der Finanzchef keine genaue Zahl zum Rückgang der Nutzung.</p></details>
+</div></section>
+</main>
+<script>{
+const eur=n=>n.toLocaleString('de-DE');
+const Z=[['init','a','€',31.9,66,[['Läuft schief',35,19,'Jahresziel verfehlt, Marge bleibt schwach'],['Läuft ordentlich',40,38,'Marge erholt sich teilweise'],['Läuft super',25,60,'Große Aufträge laufen, Vertrauen kehrt zurück']]],
+['Pfisterer','b','€',65.6,113,[['Läuft schief',30,35,'Weniger Aufträge, Marge sinkt'],['Läuft ordentlich',45,67,'Wächst weiter, wie erwartet'],['Läuft super',25,103,'Gleichstrom-Technik schlägt ein']]],
+['Medistim','c','NOK',352,528,[['Läuft schief',30,197,'Nutzung stockt, Börse zahlt weniger'],['Läuft ordentlich',45,349,'Wächst solide, bleibt teuer bewertet'],['Läuft super',25,480,'USA zieht an, Marge steigt']]]];
+document.getElementById('sz').innerHTML=Z.map(([n,c,u,p,m,r])=>`<div class="${c}"><h3>${n}</h3><div class="sc">${r.map(([t,q,v,w])=>`<div class="r"><div class="t"><span><b>${t}</b> · ${q} %</span><b>${v} ${u}</b></div><div class="tr"><i style="width:${v/m*100}%"></i><u style="left:${p/m*100}%"></u></div><small>${w}. Aus 1.000 € würden etwa ${eur(Math.round(v/p*100)*10)} €.</small></div>`).join('')}</div></div>`).join('');
+const C=[['init','a',[30,20,15,35],'In etwa der Hälfte der Fälle steht die Aktie höher als heute.'],['Pfisterer','b',[30,25,20,25],'In etwa 45 von 100 Fällen steht die Aktie höher als heute.'],['Medistim','c',[30,30,20,20],'In etwa 40 von 100 Fällen steht die Aktie höher als heute.']],L=['mehr als 30 % tiefer','bis 30 % tiefer','bis 30 % höher','mehr als 30 % höher'];
+document.getElementById('ch').innerHTML=C.map(([n,c,a,t])=>`<div class="${c}"><h3>${n}</h3><div class="st">${a.map((v,i)=>`<div class="k${i}" style="flex:${v} 1 0" title="${L[i]}: ${v} %">${v} %</div>`).join('')}</div><p>${t}</p></div>`).join('');
+const Q={
+iq:['Q3-Bericht','https://www.initse.com/fileadmin/user_upload/Content/8_IR/5_Financial_reports/DE/2026/init_SE_Quartalsmitteilung_Q3_2026.pdf','init, Quartalsbericht Q3 2026'],
+iw:['Warburg','https://www.initse.com/fileadmin/user_upload/Content/8_IR/4_Share/initSE_Comment_20260814_en.pdf','init, Studie von Warburg, August 2026 (vor der Gewinnwarnung)'],
+ik:['4investors','https://www.4investors.de/nachrichten/boerse.php?sektion=stock&ID=190617','init, Kapitalerhöhung im Juni'],
+ic:['Firmenmeldung','https://www.finanzen.ch/nachrichten/aktien/eqs-news-init-innovation-in-traffic-systems-se-irregular-activities-in-subsystems-of-subsidiary-within-the-business-unit-cloud-solutions-1036811988','init, Meldung zum IT-Vorfall'],
+pq:['Q3-Bericht','https://www.pfisterer.com/sites/default/files/2026-11/20261118_Q3%202026_DE_final.pdf','Pfisterer, Quartalsbericht Q3 2026'],
+pc:['Telefonkonferenz','https://stockanalysis.com/quote/etr/PFS0/transcripts/683634-q3-2026/','Pfisterer, Telefonkonferenz Q3 2026'],
+pr:['aktiencheck','https://aktiencheck.de/artikel/pfisterer-aktie-rueckstellungen-fuer-freileitungsprojekt-druecken-marge','Pfisterer, Rückstellung für ein Freileitungsprojekt'],
+mq:['Q3-Bericht','https://cdn.prod.website-files.com/6482c8d760f9ba2ad73f8901/6adb1c6b7650551574acccc3_684683_Q3%202026%20Financial%20Report-FINAL.pdf','Medistim, Quartalsbericht Q3 2026'],
+mc:['Telefonkonferenz','https://stockanalysis.com/quote/osl/MEDI/transcripts/537319-q3-2026/','Medistim, Telefonkonferenz Q3 2026'],
+mg:['Geschäftsbericht','https://cdn.prod.website-files.com/647f3c507cb92c6f6cdbec2b/69de375d7cafb1274f025458_Annual%20Report%202025-FINAL-final.pdf','Medistim, Geschäftsbericht 2025']};
+const G=[['init','a',[
+[3,'Vor der Gewinnwarnung erwartete Warburg für 2027 noch 54 Mio. € operativen Gewinn. Mir reichen in der Rechnung 43 Mio. € für einen höheren Kurs.','iw'],
+[2,'Fest vereinbarte Arbeit für gut 1,2 Mrd. €, das ist etwa dreimal der Jahresumsatz.','iq'],
+[2,'65 bis 75 % des Umsatzes kommen von Stammkunden.','iw']],[
+[3,'Für das gekürzte Jahresziel fehlen im vierten Quartal noch 19 bis 23 Mio. €. In neun Monaten waren es zusammen nur 14 Mio. €.','iq'],
+[2,'Im Juni gab es neue Aktien zu 46,95 €, im November kam die Gewinnwarnung. Das kostet Vertrauen.','ik'],
+[2,'In neun Monaten kamen nur 6,7 Mio. € aus dem Geschäft herein, im Vorjahr 33,3 Mio. €.','iq'],
+[1,'IT-Vorfall bei der Cloud-Tochter. Der Schaden soll klein sein.','ic']]],
+['Pfisterer','b',[
+[3,'Neue Technik für Gleichstromleitungen, die beim Netzausbau gebraucht wird. Verkaufsstart 2027.','pc'],
+[2,'Aufträge für 356 Mio. € liegen in den Büchern, so viele wie nie.','pq'],
+[2,'Umsatz in neun Monaten um 18 % gewachsen.','pq']],[
+[2,'Es kamen 6 % weniger neue Aufträge herein als im Vorjahr, vor allem wegen des Nahen Ostens.','pq'],
+[2,'Der Gewinn 2026 sieht durch eine sehr niedrige Steuer besser aus, als er ist.','pq'],
+[2,'Für mögliche Mängel an einem Freileitungsprojekt musste Geld zurückgelegt werden.','pr']]],
+['Medistim','c',[
+[3,'Bisher wird nur bei etwa 40 % der Bypass-Operationen in den USA damit gemessen. In China sind es schon etwa 70 %.','mq'],
+[2,'Der Umsatz in China stieg in neun Monaten um 51 %.','mq'],
+[2,'Europäische Leitlinien empfehlen die Messung. In den USA fehlt das noch.','mg']],[
+[3,'Im dritten Quartal sank die Nutzung laut Finanzchef. Höhere Preise haben das ausgeglichen.','mc'],
+[3,'Die Aktie ist hoch bewertet. Schon wenn alles ordentlich läuft, bleibt der Kurs etwa gleich.',null],
+[1,'Die große Studie für Gefäß-Operationen ist erst 2029 fertig.','mc']]]];
+const li=a=>a.map(([w,t,q])=>`<li class="g"><span class="w" role="img" aria-label="Gewicht ${w} von 3">${[1,2,3].map(i=>`<i class="${i<=w?'on':''}"></i>`).join('')}</span><span>${t} ${q?`<a href="${Q[q][1]}">${Q[q][0]}</a>`:'<small class="n">eigene Rechnung</small>'}</span></li>`).join('');
+document.getElementById('gr').innerHTML=G.map(([n,c,u,d])=>`<div class="${c}"><h3>${n}</h3><h4>↑ Spricht für steigende Kurse</h4><ul>${li(u)}</ul><h4>↓ Spricht für fallende Kurse</h4><ul>${li(d)}</ul></div>`).join('');
+document.getElementById('dt').innerHTML=[['4. März 2027','Medistim','Wird wieder häufiger gemessen, oder tragen nur höhere Preise das Wachstum?'],['18. März 2027','init','Hat das vierte Quartal gereicht? Für mich der wichtigste Termin der drei.'],['um den 15. April 2027','Pfisterer','Ausblick auf 2027 und neue Aufträge aus dem Nahen Osten.']].map(([d,n,t])=>`<div class="d"><b>${d}</b><span><em>${n}:</em> ${t}</span></div>`).join('');
+document.getElementById('q').innerHTML=[...Object.values(Q).map(a=>[a[2],a[1]]),['Kurse aller drei Aktien','https://stockanalysis.com/']].map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('');
+}</script></body></html>

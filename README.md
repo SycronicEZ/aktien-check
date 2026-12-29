@@ -1,5 +1,6 @@
-# Aktien-Check: Singulus und IREN
+# Aktien-Check
 
 Stand: 29. Dezember 2026. Erstellt mit KI (Claude). Allgemeine Analyse, keine Anlageberatung.
 
-**Zur Seite:** https://sycronicez.github.io/aktien-check/
+- **Singulus und IREN:** https://sycronicez.github.io/aktien-check/
+- **init, Pfisterer und Medistim:** https://sycronicez.github.io/aktien-check/nischenfirmen.html
